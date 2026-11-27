@@ -9,7 +9,7 @@ const mapsUrl =
 
 const TOUR_VIDEO_SRC = '/videos/tour-fitforge.mp4'
 const VLOG_VIDEO_SRC = '/videos/vlog-fitforge.mp4'
-const POSTER_SRC = '/fitforge-gym.png'
+const POSTER_SRC = '/fitforge-gym.avif'
 
 type IconName =
   | 'arrow'
@@ -175,7 +175,7 @@ export default function App() {
             ))}
           </div>
           <a
-            className="button button--yellow nav-cta"
+            className="button button--yellow nav-cta rounded-sm"
             href={whatsapp}
             target="_blank"
             rel="noreferrer"
