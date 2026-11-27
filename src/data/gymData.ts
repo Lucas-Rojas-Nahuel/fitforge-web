@@ -2,7 +2,9 @@
 export const GYM_LINKS = {
   whatsappBase: "https://wa.me/5493777695257",
   instagram: "https://www.instagram.com/fit.forge25/",
-  maps: "https://maps.google.com/?q=Sargento+Cabral+y+Los+Aromos,+Esquina,+Corrientes",
+  maps: "https://maps.app.goo.gl/28Up6XHPhHGRmiEt5",
+  writeReview:
+    "https://search.google.com/local/writereview?placeid=ChIJHcpn9l-LTJQRbl2lAPgCHHI",
 } as const;
 
 /* Función para obtener la URL de WhatsApp con un mensaje predefinido */

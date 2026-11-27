@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { getWhatsAppUrl, MEDIA_ASSETS } from "../data/gymData";
+import { getWhatsAppUrl, MEDIA_ASSETS, GYM_LINKS } from "../data/gymData";
 import { Icon } from "./Icon";
 
 /* Componente para renderizar la sección principal */
@@ -35,6 +35,14 @@ export function Hero() {
             </a>
             <a className="button button--outline" href="#planes">
               Ver planes <Icon name="arrow" size={18} />
+            </a>
+            <a
+              className="button button--outline"
+              href={GYM_LINKS.writeReview}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Dejar reseña en Google <Icon name="arrow" size={18} />
             </a>
           </div>
           <div className="social-proof ">

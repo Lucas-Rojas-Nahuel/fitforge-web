@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fitforgeprueba.netlify.app/sitemap.xml
