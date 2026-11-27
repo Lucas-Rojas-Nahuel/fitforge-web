@@ -1,5 +1,32 @@
-import { useRef, useState } from 'react'
-import './App.css'
+import { Experience } from './components/Experience'
+import { Footer } from './components/Footer'
+import { Hero } from './components/Hero'
+import { Location } from './components/Location'
+import { Modalities } from './components/Modalities'
+import { Navbar } from './components/Navbar'
+import { Pricing } from './components/Pricing'
+import { Rules } from './components/Rules'
+import { Schedule } from './components/Schedule'
+
+export default function App() {
+  return (
+    <main>
+      <Navbar />
+      <Hero />
+      <Modalities />
+      <Schedule />
+      <Pricing />
+      <Experience />
+      <Rules />
+      <Location />
+      <Footer />
+    </main>
+  )
+}
+
+
+/* import { useRef, useState } from 'react'
+ 
 
 const whatsapp =
   'https://wa.me/5493777695257?text=Hola%20FITFORGE%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n'
@@ -702,3 +729,4 @@ export default function App() {
 }
 
 
+ */
