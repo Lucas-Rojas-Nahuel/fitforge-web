@@ -1,10 +1,11 @@
-import { getWhatsAppUrl, GYM_LINKS, NAV_ITEMS } from '../data/gymData'
-import { Icon } from './Icon'
-import { Logo } from './Logo'
+import { getWhatsAppUrl, GYM_LINKS, NAV_ITEMS } from "../data/gymData";
+import { Icon } from "./Icon";
+import { Logo } from "./Logo";
+ 
 
 /* Componente para renderizar el pie de página */
 export function Footer() {
-  const whatsappUrl = getWhatsAppUrl()
+  const whatsappUrl = getWhatsAppUrl();
 
   return (
     <>
@@ -49,8 +50,19 @@ export function Footer() {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© 2026 FITFORGE. TODOS LOS DERECHOS RESERVADOS.</span>
-          <span>ESQUINA · CORRIENTES · ARGENTINA</span>
+          {/*   <span>© 2026 FITFORGE. TODOS LOS DERECHOS RESERVADOS.</span>
+            <span>ESQUINA · CORRIENTES · ARGENTINA</span> */}
+          <span>© 2026 FITFORGE · PROPUESTA WEB</span>
+          <span>
+            DISEÑO Y DESARROLLO POR LUCAS ROJAS{" "}
+            <a
+              href="https://github.com/Lucas-Rojas-Nahuel"
+              target="_blank"
+              className="inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors duration-200"
+            >
+                GitHub
+            </a>
+          </span>
         </div>
       </footer>
 
@@ -64,5 +76,5 @@ export function Footer() {
         <Icon name="whatsapp" size={28} />
       </a>
     </>
-  )
+  );
 }
