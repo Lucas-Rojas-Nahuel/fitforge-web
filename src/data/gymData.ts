@@ -1,6 +1,7 @@
 /* Links de Instagram, WhatsApp y Google Maps */
+/* whatsApp de el:  https://wa.me/5493777695257*/
 export const GYM_LINKS = {
-  whatsappBase: "https://wa.me/5493777695257",
+  whatsappBase: "5493777805126",
   instagram: "https://www.instagram.com/fit.forge25/",
   maps: "https://maps.app.goo.gl/28Up6XHPhHGRmiEt5",
   writeReview:
